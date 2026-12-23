@@ -1,0 +1,22 @@
+# Java / Maven / Spring Boot
+target/
+*.jar
+*.war
+.mvn/
+mvnw
+mvnw.cmd
+data/
+
+# Node / React / Vite
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
